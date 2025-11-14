@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+
+# OS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temp outputs
+tmp/
+outputs/
+
+# Secrets
+.env
+
+# Audio/Video assets
+*.mp4
+*.wav
+*.m4a
